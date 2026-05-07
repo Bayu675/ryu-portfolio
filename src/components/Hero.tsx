@@ -23,7 +23,7 @@ const Hero = () => {
             Contact Me
           </a>
           <a
-            href="/CV_BAYU_ENG.pdf"
+            href="./CV_BAYU_ENG.pdf"
             download="Bayu_Oktovian_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
